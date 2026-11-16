@@ -1,0 +1,105 @@
+{
+  "respondent": "Респондент 3 — строгая оценка",
+  "note": "демонстрационная анкета",
+  "votes": {
+    "0": {
+      "very_not": 1,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 0
+    },
+    "50": {
+      "very_not": 1,
+      "not_sweet": 1,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 0
+    },
+    "100": {
+      "very_not": 0,
+      "not_sweet": 1,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 0
+    },
+    "150": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 1,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 0
+    },
+    "200": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 1,
+      "medium": 1,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 0
+    },
+    "250": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 1,
+      "sweet": 1,
+      "very_sweet": 0,
+      "sickly": 0
+    },
+    "300": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 1,
+      "very_sweet": 1,
+      "sickly": 0
+    },
+    "350": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 1,
+      "sickly": 0
+    },
+    "400": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 1
+    },
+    "450": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 1
+    },
+    "500": {
+      "very_not": 0,
+      "not_sweet": 0,
+      "not_very": 0,
+      "medium": 0,
+      "sweet": 0,
+      "very_sweet": 0,
+      "sickly": 1
+    }
+  }
+}

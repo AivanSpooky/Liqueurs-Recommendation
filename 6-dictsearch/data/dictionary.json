@@ -1,0 +1,161 @@
+{
+  "object": "ликёр",
+  "feature": {
+    "key": "sugar",
+    "label": "сладость",
+    "unit": "г/л",
+    "field": "sugar_gpl"
+  },
+  "objects": [
+    {
+      "id": "L01",
+      "name": "Bols Crème de Menthe Green",
+      "sugar_gpl": 400
+    },
+    {
+      "id": "L02",
+      "name": "Génépi des Pères Chartreux",
+      "sugar_gpl": 200
+    },
+    {
+      "id": "L03",
+      "name": "Jägermeister",
+      "sugar_gpl": 136
+    },
+    {
+      "id": "L04",
+      "name": "Chartreuse Verte",
+      "sugar_gpl": 250
+    },
+    {
+      "id": "L05",
+      "name": "Amaro Averna",
+      "sugar_gpl": 230
+    },
+    {
+      "id": "L06",
+      "name": "Fernet-Branca",
+      "sugar_gpl": 80
+    },
+    {
+      "id": "L07",
+      "name": "Amaro Montenegro",
+      "sugar_gpl": 220
+    },
+    {
+      "id": "L08",
+      "name": "Cointreau",
+      "sugar_gpl": 200
+    },
+    {
+      "id": "L09",
+      "name": "Villa Massa Limoncello",
+      "sugar_gpl": 320
+    },
+    {
+      "id": "L10",
+      "name": "Grand Marnier Cordon Rouge",
+      "sugar_gpl": 214
+    },
+    {
+      "id": "L11",
+      "name": "Giffard Pamplemousse",
+      "sugar_gpl": 260
+    },
+    {
+      "id": "L12",
+      "name": "Lejay Crème de Cassis de Dijon",
+      "sugar_gpl": 400
+    },
+    {
+      "id": "L13",
+      "name": "Ponche Crema",
+      "sugar_gpl": 240
+    },
+    {
+      "id": "L14",
+      "name": "Giffard Crème de Fraise des Bois",
+      "sugar_gpl": 380
+    },
+    {
+      "id": "L15",
+      "name": "Giffard Abricot du Roussillon",
+      "sugar_gpl": 280
+    },
+    {
+      "id": "L16",
+      "name": "Archers Peach Schnapps",
+      "sugar_gpl": 280
+    },
+    {
+      "id": "L17",
+      "name": "Malibu Original",
+      "sugar_gpl": 180
+    },
+    {
+      "id": "L18",
+      "name": "Midori",
+      "sugar_gpl": 300
+    },
+    {
+      "id": "L19",
+      "name": "Bols Crème de Banane",
+      "sugar_gpl": 400
+    },
+    {
+      "id": "L20",
+      "name": "Disaronno Originale",
+      "sugar_gpl": 300
+    },
+    {
+      "id": "L21",
+      "name": "Luxardo Amaretto di Saschira",
+      "sugar_gpl": 280
+    },
+    {
+      "id": "L22",
+      "name": "Frangelico",
+      "sugar_gpl": 240
+    },
+    {
+      "id": "L23",
+      "name": "Nocino Riserva",
+      "sugar_gpl": 220
+    },
+    {
+      "id": "L24",
+      "name": "Mr Black Cold Brew",
+      "sugar_gpl": 160
+    },
+    {
+      "id": "L25",
+      "name": "Kahlúa",
+      "sugar_gpl": 393
+    },
+    {
+      "id": "L26",
+      "name": "Bols Crème de Cacao Brown",
+      "sugar_gpl": 395
+    },
+    {
+      "id": "L27",
+      "name": "Bols Crème de Cacao White",
+      "sugar_gpl": 395
+    },
+    {
+      "id": "L28",
+      "name": "Baileys Original Irish Cream",
+      "sugar_gpl": 224
+    },
+    {
+      "id": "L29",
+      "name": "Amarula",
+      "sugar_gpl": 200
+    },
+    {
+      "id": "L30",
+      "name": "Warninks Advocaat",
+      "sugar_gpl": 260
+    }
+  ]
+}

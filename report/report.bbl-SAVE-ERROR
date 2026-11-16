@@ -1,0 +1,778 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{lops2011}{incollection}{useeditor=false}{}
+      \name{author}{3}{}{%
+        {{hash=e2de4717b0a7f2faba103bdaf4b03bee}{%
+           family={Lops},
+           familyi={L\bibinitperiod},
+           given={Pasquale},
+           giveni={P\bibinitperiod}}}%
+        {{hash=2f106eb722eff496058a71938fe7f236}{%
+           family={Gemmis},
+           familyi={G\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=648dfaca113383f23724ce78b40b515f}{%
+           family={Semeraro},
+           familyi={S\bibinitperiod},
+           given={Giovanni},
+           giveni={G\bibinitperiod}}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=5abb1d77d80f46918651a5bbc5ee8371}{%
+           family={Ricci},
+           familyi={R\bibinitperiod},
+           given={Francesco},
+           giveni={F\bibinitperiod}}}%
+        {{hash=e583bae19511d6aca7ecc9e44953ed07}{%
+           family={Rokach},
+           familyi={R\bibinitperiod},
+           given={Lior},
+           giveni={L\bibinitperiod}}}%
+        {{hash=4610f4e9c8ec107e9ad7dfe04a1d7c30}{%
+           family={Shapira},
+           familyi={S\bibinitperiod},
+           given={Bracha},
+           giveni={B\bibinitperiod}}}%
+        {{hash=e70d5538b6a5795b5184760f1044b185}{%
+           family={Kantor},
+           familyi={K\bibinitperiod},
+           given={Paul\bibnamedelima B.},
+           giveni={P\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Нью-Йорк}, {США}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{fullhash}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{fullhashraw}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{bibnamehash}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{authorbibnamehash}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{authornamehash}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{authorfullhash}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{authorfullhashraw}{aa18da94833ea2bc46a83befb16f9485}
+      \strng{editorbibnamehash}{634300cd49419dfc9d76cdc3fd4ecce2}
+      \strng{editornamehash}{634300cd49419dfc9d76cdc3fd4ecce2}
+      \strng{editorfullhash}{9b3f96e2f62ebfd31dfddc10e4dc3f92}
+      \strng{editorfullhashraw}{9b3f96e2f62ebfd31dfddc10e4dc3f92}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Recommender Systems Handbook}
+      \field{title}{Content-based Recommender Systems: State of the Art and Trends}
+      \field{year}{2011}
+      \field{pages}{73\bibrangedash 105}
+      \range{pages}{33}
+    \endentry
+    \entry{pazzani2007}{incollection}{}{}
+      \name{author}{2}{}{%
+        {{hash=322c0d05bf49c6888d62bf2d57ec465e}{%
+           family={Pazzani},
+           familyi={P\bibinitperiod},
+           given={Michael\bibnamedelima J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=8e2715b58f26d42675ca26b0290bf7be}{%
+           family={Billsus},
+           familyi={B\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Берлин}, {Германия}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{fullhash}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{fullhashraw}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{bibnamehash}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{authorbibnamehash}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{authornamehash}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{authorfullhash}{857efa9bc3bdfc791e155690ca08c342}
+      \strng{authorfullhashraw}{857efa9bc3bdfc791e155690ca08c342}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{The Adaptive Web. Lecture Notes in Computer Science, vol. 4321}
+      \field{title}{Content-Based Recommendation Systems}
+      \field{year}{2007}
+      \field{pages}{325\bibrangedash 341}
+      \range{pages}{17}
+    \endentry
+    \entry{eu-spirits}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=76338a49947da2a218c0eb9f4e1ed100}{%
+           family={{Европейский парламент и Совет ЕС}},
+           familyi={Е\bibinitperiod}}}%
+      }
+      \strng{namehash}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{fullhash}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{fullhashraw}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{bibnamehash}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{authorbibnamehash}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{authornamehash}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{authorfullhash}{76338a49947da2a218c0eb9f4e1ed100}
+      \strng{authorfullhashraw}{76338a49947da2a218c0eb9f4e1ed100}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Regulation (EU) 2019/787 on the definition, description, presentation and labelling of spirit drinks}
+      \field{urlday}{13}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://eur-lex.europa.eu/eli/reg/2019/787/oj
+      \endverb
+      \verb{url}
+      \verb https://eur-lex.europa.eu/eli/reg/2019/787/oj
+      \endverb
+    \endentry
+    \entry{bolshakova2011}{book}{useauthor=false}{}
+      \name{author}{6}{}{%
+        {{hash=98bb73106c50839e5ba2ba2c726fe681}{%
+           family={Большакова},
+           familyi={Б\bibinitperiod},
+           given={Е.\bibnamedelimi И.},
+           giveni={Е\bibinitperiod\bibinitdelim И\bibinitperiod}}}%
+        {{hash=10660a8811b83aeb46e44041ab68b8a2}{%
+           family={Клышинский},
+           familyi={К\bibinitperiod},
+           given={Э.\bibnamedelimi С.},
+           giveni={Э\bibinitperiod\bibinitdelim С\bibinitperiod}}}%
+        {{hash=a3fd8be7df17ed1eebb1eaba1948579d}{%
+           family={Ландэ},
+           familyi={Л\bibinitperiod},
+           given={Д.\bibnamedelimi В.},
+           giveni={Д\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+        {{hash=1856fb8c31c0b0764a1ec79e3b7d1b03}{%
+           family={Носков},
+           familyi={Н\bibinitperiod},
+           given={А.\bibnamedelimi А.},
+           giveni={А\bibinitperiod\bibinitdelim А\bibinitperiod}}}%
+        {{hash=b19575eef9f8a544ffbff24567c837a7}{%
+           family={Пескова},
+           familyi={П\bibinitperiod},
+           given={О.\bibnamedelimi В.},
+           giveni={О\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+        {{hash=ab80f9f8b45980c2001f486f32425613}{%
+           family={Ягунова},
+           familyi={Я\bibinitperiod},
+           given={Е.\bibnamedelimi В.},
+           giveni={Е\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {М.}%
+      }
+      \list{publisher}{1}{%
+        {МИЭМ}%
+      }
+      \strng{authorbibnamehash}{144710af52ce9ff027bad3efad1aa355}
+      \strng{authornamehash}{144710af52ce9ff027bad3efad1aa355}
+      \strng{authorfullhash}{1ac5e0c20cfab42ef84c3683bcd5f75b}
+      \strng{authorfullhashraw}{1ac5e0c20cfab42ef84c3683bcd5f75b}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labeltitlesource}{title}
+      \field{pagetotal}{272}
+      \field{title}{Автоматическая обработка текстов на естественном языке и компьютерная лингвистика}
+      \field{year}{2011}
+    \endentry
+    \entry{spearman1904}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=ed852c40e9206ab5c99b48c4b9f2ab38}{%
+           family={Spearman},
+           familyi={S\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{fullhash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{fullhashraw}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{bibnamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorbibnamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authornamehash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorfullhash}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \strng{authorfullhashraw}{ed852c40e9206ab5c99b48c4b9f2ab38}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{15}
+      \field{journaltitle}{The American Journal of Psychology}
+      \field{title}{The Proof and Measurement of Association between Two Things}
+      \field{year}{1904}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{72\bibrangedash 101}
+      \range{pages}{30}
+      \field{volume}{15}
+      \range{volume}{1}
+    \endentry
+    \entry{volkova2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8b9a47bf38eb960847c4a4d2bf617b6b}{%
+           family={Волкова},
+           familyi={В\bibinitperiod},
+           given={Л.\bibnamedelimi Л.},
+           giveni={Л\bibinitperiod\bibinitdelim Л\bibinitperiod}}}%
+        {{hash=80923340bc89fdfcf48eec35c9d54f44}{%
+           family={Строганов},
+           familyi={С\bibinitperiod},
+           given={Ю.\bibnamedelimi В.},
+           giveni={Ю\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+      }
+      \strng{namehash}{e892d777657fa5a406971c2716f212ca}
+      \strng{fullhash}{e892d777657fa5a406971c2716f212ca}
+      \strng{fullhashraw}{e892d777657fa5a406971c2716f212ca}
+      \strng{bibnamehash}{e892d777657fa5a406971c2716f212ca}
+      \strng{authorbibnamehash}{e892d777657fa5a406971c2716f212ca}
+      \strng{authornamehash}{e892d777657fa5a406971c2716f212ca}
+      \strng{authorfullhash}{e892d777657fa5a406971c2716f212ca}
+      \strng{authorfullhashraw}{e892d777657fa5a406971c2716f212ca}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Новые информационные технологии в автоматизированных системах}
+      \field{title}{Об ассоциативных бинарных мерах близости документов: классификация и приложение к кластеризации}
+      \field{year}{2014}
+      \field{number}{17}
+      \range{number}{1}
+      \field{pages}{421\bibrangedash 432}
+      \range{pages}{12}
+    \endentry
+    \entry{rada1989}{article}{useauthor=false}{}
+      \name{author}{4}{}{%
+        {{hash=46349a43b638cd6ff8b6fd5afaac5867}{%
+           family={Rada},
+           familyi={R\bibinitperiod},
+           given={Roy},
+           giveni={R\bibinitperiod}}}%
+        {{hash=913aa0a4df10d7e582738f27633fdb92}{%
+           family={Mili},
+           familyi={M\bibinitperiod},
+           given={Hafedh},
+           giveni={H\bibinitperiod}}}%
+        {{hash=fbb602e1e82d69c01166cab3b77b39f5}{%
+           family={Bicknell},
+           familyi={B\bibinitperiod},
+           given={Ellen},
+           giveni={E\bibinitperiod}}}%
+        {{hash=216379a270d2e818f6be04d4d1e96327}{%
+           family={Blettner},
+           familyi={B\bibinitperiod},
+           given={Maria},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{authorbibnamehash}{061ee9407cf7b2331a8474c490945bd1}
+      \strng{authornamehash}{061ee9407cf7b2331a8474c490945bd1}
+      \strng{authorfullhash}{76a8b528961c2d0d2c96d6f096836ec3}
+      \strng{authorfullhashraw}{76a8b528961c2d0d2c96d6f096836ec3}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{19}
+      \field{journaltitle}{IEEE Transactions on Systems, Man, and Cybernetics}
+      \field{title}{Development and Application of a Metric on Semantic Nets}
+      \field{year}{1989}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{17\bibrangedash 30}
+      \range{pages}{14}
+      \field{volume}{19}
+      \range{volume}{1}
+    \endentry
+    \entry{wu-palmer}{inproceedings}{}{}
+      \name{author}{2}{}{%
+        {{hash=cef3c3e80378faa5508a4e34863135ac}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Zhibiao},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=8c92d21f9aded31210d396bfc368310b}{%
+           family={Palmer},
+           familyi={P\bibinitperiod},
+           given={Martha},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Лас-Крусес}, {США}}%
+      }
+      \strng{namehash}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{fullhash}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{fullhashraw}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{bibnamehash}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{authorbibnamehash}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{authornamehash}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{authorfullhash}{4995f01e825c56a95cffb0656bbddd8f}
+      \strng{authorfullhashraw}{4995f01e825c56a95cffb0656bbddd8f}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 32nd Annual Meeting of the Association for Computational Linguistics}
+      \field{title}{Verb Semantics and Lexical Selection}
+      \field{year}{1994}
+      \field{pages}{133\bibrangedash 138}
+      \range{pages}{6}
+    \endentry
+    \entry{resnik1995}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=ba57143778a42bc76658900fe675e760}{%
+           family={Resnik},
+           familyi={R\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Монреаль}, {Канада}}%
+      }
+      \strng{namehash}{ba57143778a42bc76658900fe675e760}
+      \strng{fullhash}{ba57143778a42bc76658900fe675e760}
+      \strng{fullhashraw}{ba57143778a42bc76658900fe675e760}
+      \strng{bibnamehash}{ba57143778a42bc76658900fe675e760}
+      \strng{authorbibnamehash}{ba57143778a42bc76658900fe675e760}
+      \strng{authornamehash}{ba57143778a42bc76658900fe675e760}
+      \strng{authorfullhash}{ba57143778a42bc76658900fe675e760}
+      \strng{authorfullhashraw}{ba57143778a42bc76658900fe675e760}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 14th International Joint Conference on Artificial Intelligence (IJCAI-95)}
+      \field{title}{Using Information Content to Evaluate Semantic Similarity in a Taxonomy}
+      \field{year}{1995}
+      \field{pages}{448\bibrangedash 453}
+      \range{pages}{6}
+    \endentry
+    \entry{lin1998}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=2e7ed8cdaec24e8abe4685e384ec3a2e}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Dekang},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Мэдисон}, {США}}%
+      }
+      \strng{namehash}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{fullhash}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{fullhashraw}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{bibnamehash}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{authorbibnamehash}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{authornamehash}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{authorfullhash}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \strng{authorfullhashraw}{2e7ed8cdaec24e8abe4685e384ec3a2e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 15th International Conference on Machine Learning (ICML-98)}
+      \field{title}{An Information-Theoretic Definition of Similarity}
+      \field{year}{1998}
+      \field{pages}{296\bibrangedash 304}
+      \range{pages}{9}
+    \endentry
+    \entry{shannon1948}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=536c91678d1dde76c9acd47047556291}{%
+           family={Shannon},
+           familyi={S\bibinitperiod},
+           given={Claude\bibnamedelima E.},
+           giveni={C\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{536c91678d1dde76c9acd47047556291}
+      \strng{fullhash}{536c91678d1dde76c9acd47047556291}
+      \strng{fullhashraw}{536c91678d1dde76c9acd47047556291}
+      \strng{bibnamehash}{536c91678d1dde76c9acd47047556291}
+      \strng{authorbibnamehash}{536c91678d1dde76c9acd47047556291}
+      \strng{authornamehash}{536c91678d1dde76c9acd47047556291}
+      \strng{authorfullhash}{536c91678d1dde76c9acd47047556291}
+      \strng{authorfullhashraw}{536c91678d1dde76c9acd47047556291}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{27}
+      \field{journaltitle}{Bell System Technical Journal}
+      \field{title}{A Mathematical Theory of Communication}
+      \field{year}{1948}
+      \field{number}{3}
+      \range{number}{1}
+      \field{pages}{379\bibrangedash 423}
+      \range{pages}{45}
+      \field{volume}{27}
+      \range{volume}{1}
+    \endentry
+    \entry{critic1995}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=3b3381a7886090996c36b3854e44c8be}{%
+           family={Diakoulaki},
+           familyi={D\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+        {{hash=8ce069cd73bf678f5ee858eb57aa5055}{%
+           family={Mavrotas},
+           familyi={M\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=dd2c6ef0f3ec4d4fc2a2763181db3870}{%
+           family={Papayannakis},
+           familyi={P\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{4d0584478504855fc18a0791ecd3308b}
+      \strng{fullhash}{4d0584478504855fc18a0791ecd3308b}
+      \strng{fullhashraw}{4d0584478504855fc18a0791ecd3308b}
+      \strng{bibnamehash}{4d0584478504855fc18a0791ecd3308b}
+      \strng{authorbibnamehash}{4d0584478504855fc18a0791ecd3308b}
+      \strng{authornamehash}{4d0584478504855fc18a0791ecd3308b}
+      \strng{authorfullhash}{4d0584478504855fc18a0791ecd3308b}
+      \strng{authorfullhashraw}{4d0584478504855fc18a0791ecd3308b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{22}
+      \field{journaltitle}{Computers \& Operations Research}
+      \field{title}{Determining Objective Weights in Multiple Criteria Problems: The CRITIC Method}
+      \field{year}{1995}
+      \field{number}{7}
+      \range{number}{1}
+      \field{pages}{763\bibrangedash 770}
+      \range{pages}{8}
+      \field{volume}{22}
+      \range{volume}{1}
+    \endentry
+    \entry{schein2002}{inproceedings}{useauthor=false}{}
+      \name{author}{4}{}{%
+        {{hash=a441f642037bf68250ff88f077e1fe31}{%
+           family={Schein},
+           familyi={S\bibinitperiod},
+           given={Andrew\bibnamedelima I.},
+           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=d265c2dc5193cadf99b30a542d79fe1f}{%
+           family={Popescul},
+           familyi={P\bibinitperiod},
+           given={Alexandrin},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8c54dc99b4e842ee37250eda3c57ef20}{%
+           family={Ungar},
+           familyi={U\bibinitperiod},
+           given={Lyle\bibnamedelima H.},
+           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=549169a0bdf499958ccbde7460e4e544}{%
+           family={Pennock},
+           familyi={P\bibinitperiod},
+           given={David\bibnamedelima M.},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Тампере}, {Финляндия}}%
+      }
+      \strng{authorbibnamehash}{79d7d1a0a09201617348523585e2274f}
+      \strng{authornamehash}{79d7d1a0a09201617348523585e2274f}
+      \strng{authorfullhash}{1be7c01f0df85e13cc8a45dc3d286449}
+      \strng{authorfullhashraw}{1be7c01f0df85e13cc8a45dc3d286449}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 25th Annual International ACM SIGIR Conference}
+      \field{title}{Methods and Metrics for Cold-Start Recommendations}
+      \field{year}{2002}
+      \field{pages}{253\bibrangedash 260}
+      \range{pages}{8}
+    \endentry
+    \entry{herlocker2004}{article}{useauthor=false}{}
+      \name{author}{4}{}{%
+        {{hash=11adc12c215ee07ae6c277697026ad69}{%
+           family={Herlocker},
+           familyi={H\bibinitperiod},
+           given={Jonathan\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=4d9331f432435b9538e5760a6e33696c}{%
+           family={Konstan},
+           familyi={K\bibinitperiod},
+           given={Joseph\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=ac51b48e8715032320ce39ccefa9d5e6}{%
+           family={Terveen},
+           familyi={T\bibinitperiod},
+           given={Loren\bibnamedelima G.},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=103f17232cb12327542ac0fff0a997ae}{%
+           family={Riedl},
+           familyi={R\bibinitperiod},
+           given={John\bibnamedelima T.},
+           giveni={J\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{authorbibnamehash}{ffdfdc923df2fcd4d054246c24d05681}
+      \strng{authornamehash}{ffdfdc923df2fcd4d054246c24d05681}
+      \strng{authorfullhash}{5165993bfd6ab8c10c0815a14afae84c}
+      \strng{authorfullhashraw}{5165993bfd6ab8c10c0815a14afae84c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{22}
+      \field{journaltitle}{ACM Transactions on Information Systems}
+      \field{title}{Evaluating Collaborative Filtering Recommender Systems}
+      \field{year}{2004}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{5\bibrangedash 53}
+      \range{pages}{49}
+      \field{volume}{22}
+      \range{volume}{1}
+    \endentry
+    \entry{ziegler2005}{inproceedings}{useauthor=false}{}
+      \name{author}{4}{}{%
+        {{hash=dcbcdf51dad1917e55004e62d9af7702}{%
+           family={Ziegler},
+           familyi={Z\bibinitperiod},
+           given={Cai-Nicolas},
+           giveni={C\bibinithyphendelim N\bibinitperiod}}}%
+        {{hash=717fe79c6e213f5c8d636b6e8638ed35}{%
+           family={McNee},
+           familyi={M\bibinitperiod},
+           given={Sean\bibnamedelima M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=4d9331f432435b9538e5760a6e33696c}{%
+           family={Konstan},
+           familyi={K\bibinitperiod},
+           given={Joseph\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=3219839db4fe80ba4ba35fa6aae531b6}{%
+           family={Lausen},
+           familyi={L\bibinitperiod},
+           given={Georg},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Тиба}, {Япония}}%
+      }
+      \strng{authorbibnamehash}{563474f84540139af2b0e175bcc0ec10}
+      \strng{authornamehash}{563474f84540139af2b0e175bcc0ec10}
+      \strng{authorfullhash}{0e01863175537164b1a73d192a19a1d3}
+      \strng{authorfullhashraw}{0e01863175537164b1a73d192a19a1d3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 14th International Conference on World Wide Web (WWW '05)}
+      \field{title}{Improving Recommendation Lists Through Topic Diversification}
+      \field{year}{2005}
+      \field{pages}{22\bibrangedash 32}
+      \range{pages}{11}
+    \endentry
+    \entry{rocchio1971}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{hash=29ef06aa4091012056fac06d041ea460}{%
+           family={Rocchio},
+           familyi={R\bibinitperiod},
+           given={J.\bibnamedelimi J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=7cce77040cccf3822126400b46318ab3}{%
+           family={Salton},
+           familyi={S\bibinitperiod},
+           given={Gerard},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Энглвуд-Клиффс}, {США}}%
+      }
+      \list{publisher}{1}{%
+        {Prentice-Hall}%
+      }
+      \strng{namehash}{29ef06aa4091012056fac06d041ea460}
+      \strng{fullhash}{29ef06aa4091012056fac06d041ea460}
+      \strng{fullhashraw}{29ef06aa4091012056fac06d041ea460}
+      \strng{bibnamehash}{29ef06aa4091012056fac06d041ea460}
+      \strng{authorbibnamehash}{29ef06aa4091012056fac06d041ea460}
+      \strng{authornamehash}{29ef06aa4091012056fac06d041ea460}
+      \strng{authorfullhash}{29ef06aa4091012056fac06d041ea460}
+      \strng{authorfullhashraw}{29ef06aa4091012056fac06d041ea460}
+      \strng{editorbibnamehash}{7cce77040cccf3822126400b46318ab3}
+      \strng{editornamehash}{7cce77040cccf3822126400b46318ab3}
+      \strng{editorfullhash}{7cce77040cccf3822126400b46318ab3}
+      \strng{editorfullhashraw}{7cce77040cccf3822126400b46318ab3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{The SMART Retrieval System: Experiments in Automatic Document Processing}
+      \field{title}{Relevance Feedback in Information Retrieval}
+      \field{year}{1971}
+      \field{pages}{313\bibrangedash 323}
+      \range{pages}{11}
+    \endentry
+    \entry{manning2008}{book}{}{}
+      \name{author}{3}{}{%
+        {{hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=68f523934985e2f967ab2b15f4ded07c}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={Prabhakar},
+           giveni={P\bibinitperiod}}}%
+        {{hash=9a80de0e5ec6df57363aaf321a5d05be}{%
+           family={Schütze},
+           familyi={S\bibinitperiod},
+           given={Hinrich},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Кембридж}, {Великобритания}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authornamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{pagetotal}{482}
+      \field{title}{Introduction to Information Retrieval}
+      \field{year}{2008}
+    \endentry
+    \entry{jannach2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=8044b9528a8ea937291cf64035350877}{%
+           family={Jannach},
+           familyi={J\bibinitperiod},
+           given={Dietmar},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{8044b9528a8ea937291cf64035350877}
+      \strng{fullhash}{8044b9528a8ea937291cf64035350877}
+      \strng{fullhashraw}{8044b9528a8ea937291cf64035350877}
+      \strng{bibnamehash}{8044b9528a8ea937291cf64035350877}
+      \strng{authorbibnamehash}{8044b9528a8ea937291cf64035350877}
+      \strng{authornamehash}{8044b9528a8ea937291cf64035350877}
+      \strng{authorfullhash}{8044b9528a8ea937291cf64035350877}
+      \strng{authorfullhashraw}{8044b9528a8ea937291cf64035350877}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{22}
+      \field{journaltitle}{AI Communications}
+      \field{title}{Fast Computation of Query Relaxations for Knowledge-Based Recommenders}
+      \field{year}{2009}
+      \field{number}{4}
+      \range{number}{1}
+      \field{pages}{235\bibrangedash 248}
+      \range{pages}{14}
+      \field{volume}{22}
+      \range{volume}{1}
+    \endentry
+    \entry{mcsherry2003}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=2819ba85e3f2e43ed8b3716a5bad3a4c}{%
+           family={McSherry},
+           familyi={M\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {{Берлин}, {Германия}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{fullhash}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{fullhashraw}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{bibnamehash}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{authorbibnamehash}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{authornamehash}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{authorfullhash}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \strng{authorfullhashraw}{2819ba85e3f2e43ed8b3716a5bad3a4c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Case-Based Reasoning Research and Development (ICCBR 2003). Lecture Notes in Computer Science, vol. 2689}
+      \field{title}{Similarity and Compromise}
+      \field{year}{2003}
+      \field{pages}{291\bibrangedash 305}
+      \range{pages}{15}
+    \endentry
+    \entry{friedl2008}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=0ebd427f3cc0cfbda09cef9998f8f5b8}{%
+           family={Фридл},
+           familyi={Ф\bibinitperiod},
+           given={Дж.},
+           giveni={Д\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {СПб.}%
+      }
+      \list{publisher}{1}{%
+        {Символ-Плюс}%
+      }
+      \strng{namehash}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{fullhash}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{fullhashraw}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{bibnamehash}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{authorbibnamehash}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{authornamehash}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{authorfullhash}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \strng{authorfullhashraw}{0ebd427f3cc0cfbda09cef9998f8f5b8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{pagetotal}{608}
+      \field{title}{Регулярные выражения}
+      \field{year}{2008}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
