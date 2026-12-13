@@ -1,0 +1,916 @@
+@prefix liq: <http://liqueurs.example.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+liq:Cocktail_amaretto_sauer a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Амаретто сауэр"@ru ;
+    liq:containsLiqueur liq:L20 .
+
+liq:Cocktail_b_52 a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "B-52"@ru ;
+    liq:containsLiqueur liq:L10,
+        liq:L25,
+        liq:L28 .
+
+liq:Cocktail_belyi_russkii a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Белый русский"@ru ;
+    liq:containsLiqueur liq:L25 .
+
+liq:Cocktail_espresso_martini a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Эспрессо-мартини"@ru ;
+    liq:containsLiqueur liq:L24,
+        liq:L25 .
+
+liq:Cocktail_kir a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Кир"@ru ;
+    liq:containsLiqueur liq:L12 .
+
+liq:Cocktail_kosmopoliten a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Космополитен"@ru ;
+    liq:containsLiqueur liq:L08 .
+
+liq:Cocktail_kuznecik__grasshopper a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Кузнечик (Grasshopper)"@ru ;
+    liq:containsLiqueur liq:L01,
+        liq:L27 .
+
+liq:Cocktail_margarita a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Маргарита"@ru ;
+    liq:containsLiqueur liq:L08 .
+
+liq:Cocktail_mudslide a liq:Cocktail,
+        owl:NamedIndividual ;
+    rdfs:label "Mudslide"@ru ;
+    liq:containsLiqueur liq:L25,
+        liq:L28 .
+
+liq:Feature_taste a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Вкус"@ru ;
+    liq:isFeatureOf liq:Liqueur ;
+    rdfs:comment "Положение в таксономии вкуса. Задаётся классом экземпляра"@ru .
+
+liq:L02 a liq:Taste_H_S_W,
+        owl:NamedIndividual ;
+    rdfs:label "Génépi des Pères Chartreux"@ru ;
+    liq:abvPct 40.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_chartreuse_diffusion ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 200.0 ;
+    liq:volumeL 0.5 ;
+    liq:woodContact false ;
+    rdfs:comment "Альпийская полынь Artemisia genipi. Ликёр, а не абсент: закрывает лист «полынные» без 60–70% absinthe. Сахар оценка по стилю."@ru .
+
+liq:L03 a liq:Taste_H_M_K,
+        owl:NamedIndividual ;
+    rdfs:label "Jägermeister"@ru ;
+    liq:abvPct 35.0 ;
+    liq:hasSugarClass liq:SugarClass_malosladkii ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_mast_j_germeister ;
+    liq:producedIn liq:Country_germania ;
+    liq:sugarGpl 136.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Канонический kräuterlikör. 56 трав. Горечь есть, но мягче амаро. Бочковой выдержки нет."@ru .
+
+liq:L04 a liq:Taste_H_M_K,
+        owl:NamedIndividual ;
+    rdfs:label "Chartreuse Verte"@ru ;
+    liq:abvPct 55.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_p_res_chartreux ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 250.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Монастырский multi-herb на 130 растениях. Классифицирован как кройтер (альпийско-монастырский mix), не как амаро. Крепкий край шкалы."@ru .
+
+liq:L05 a liq:Taste_H_M_A,
+        owl:NamedIndividual ;
+    rdfs:label "Amaro Averna"@ru ;
+    liq:abvPct 29.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_averna___campari_group ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 230.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact true ;
+    rdfs:comment "Сицилийский амаро. Часть тиража дозревает в дубе — wood_contact=1. Карамель, цедра, мягкая горечь."@ru .
+
+liq:L06 a liq:Taste_H_M_A,
+        owl:NamedIndividual ;
+    rdfs:label "Fernet-Branca"@ru ;
+    liq:abvPct 39.0 ;
+    liq:hasSugarClass liq:SugarClass_malosladkii ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_fratelli_branca ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 80.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Агрессивный амаро. Сахар около 80 г/л — допустимо для полынных/генциановых ликёров (EU порог 80, не 100). Максимальный bitter=1."@ru .
+
+liq:L07 a liq:Taste_H_M_A,
+        owl:NamedIndividual ;
+    rdfs:label "Amaro Montenegro"@ru ;
+    liq:abvPct 23.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_montenegro ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 220.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "«Лёгкий» амаро: ваниль, роза, горький апельсин. Нужен, чтобы амаро не выглядели одним Fernet."@ru .
+
+liq:L09 a liq:Taste_F_C_Z,
+        owl:NamedIndividual ;
+    rdfs:label "Villa Massa Limoncello"@ru ;
+    liq:abvPct 30.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_villa_massa ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 320.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Сфузато-лимоны Сорренто, настойка цедры. Сахар высокий, как у большинства лимончелло."@ru .
+
+liq:L11 a liq:Taste_F_C_J,
+        owl:NamedIndividual ;
+    rdfs:label "Giffard Pamplemousse"@ru ;
+    liq:abvPct 16.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_giffard ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 260.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Грейпфрут как сок/мякоть, не как парфюм цедры. Закрывает редкий лист «соковые»."@ru .
+
+liq:L13 a liq:Taste_E_E_S,
+        owl:NamedIndividual ;
+    rdfs:label "Ponche Crema"@ru ;
+    liq:abvPct 15.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_ponche_crema___various ;
+    liq:producedIn liq:Country_venesuela ;
+    liq:sugarGpl 240.0 ;
+    liq:volumeL 0.75 ;
+    liq:woodContact false ;
+    rdfs:comment "Венесуэльский яично-молочный ликёр со специями и ромовой базой. Закрывает лист «пряный эггног». ABV у края ликёрного минимума 15%."@ru .
+
+liq:L14 a liq:Taste_F_B_L,
+        owl:NamedIndividual ;
+    rdfs:label "Giffard Crème de Fraise des Bois"@ru ;
+    liq:abvPct 16.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_giffard ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 380.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Земляника. Светлый ягодный лист без танина смородины."@ru .
+
+liq:L15 a liq:Taste_F_S_A,
+        owl:NamedIndividual ;
+    rdfs:label "Giffard Abricot du Roussillon"@ru ;
+    liq:abvPct 25.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_giffard ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 280.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Абрикос Руссильона. Не путать с amaretto: здесь фрукт, не бензальдегид косточки."@ru .
+
+liq:L16 a liq:Taste_F_S_P,
+        owl:NamedIndividual ;
+    rdfs:label "Archers Peach Schnapps"@ru ;
+    liq:abvPct 18.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_bacardi ;
+    liq:producedIn liq:Country_velikobritania ;
+    liq:sugarGpl 280.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Персиковый schnapps. Слабоалкогольный, высокий сахар, нулевая горечь и дерево."@ru .
+
+liq:L17 a liq:Taste_F_T_C,
+        owl:NamedIndividual ;
+    rdfs:label "Malibu Original"@ru ;
+    liq:abvPct 21.0 ;
+    liq:hasSugarClass liq:SugarClass_malosladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_pernod_ricard ;
+    liq:producedIn liq:Country_barbados ;
+    liq:sugarGpl 180.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Кокос на ромовой базе. Это не сливочная эмульсия: жировой фазы молока нет, поэтому фруктовый лист, не эмульсивный."@ru .
+
+liq:L18 a liq:Taste_F_T_M,
+        owl:NamedIndividual ;
+    rdfs:label "Midori"@ru ;
+    liq:abvPct 20.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_suntory ;
+    liq:producedIn liq:Country_aponia ;
+    liq:sugarGpl 300.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Мускусная дыня. Закрывает «дынную» половину тропического листа."@ru .
+
+liq:L19 a liq:Taste_F_T_M,
+        owl:NamedIndividual ;
+    rdfs:label "Bols Crème de Banane"@ru ;
+    liq:abvPct 17.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_lucas_bols ;
+    liq:producedIn liq:Country_niderlandy ;
+    liq:sugarGpl 400.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Банановая половина того же листа. Crème-сахар, слабоалкогольный."@ru .
+
+liq:L21 a liq:Taste_N_K_S,
+        owl:NamedIndividual ;
+    rdfs:label "Luxardo Amaretto di Saschira"@ru ;
+    liq:abvPct 28.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_luxardo ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 280.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Более «сладкий миндаль», чем Disaronno. Нужен, чтобы миндальная ветка имела оба L3."@ru .
+
+liq:L22 a liq:Taste_N_H_F,
+        owl:NamedIndividual ;
+    rdfs:label "Frangelico"@ru ;
+    liq:abvPct 20.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_frangelico___gruppo_campari ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 240.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Фундук Пьемонта + ваниль и какао-намёк. Бутылка-монах не означает бочку."@ru .
+
+liq:L23 a liq:Taste_N_H_W,
+        owl:NamedIndividual ;
+    rdfs:label "Nocino Riserva"@ru ;
+    liq:abvPct 30.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_antica_distilleria_quaglia ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 220.0 ;
+    liq:volumeL 0.5 ;
+    liq:woodContact true ;
+    rdfs:comment "Зелёный грецкий орех. Танин даёт bitter=1. Riserva часто видит дуб — wood_contact=1."@ru .
+
+liq:L26 a liq:Taste_R_C_K,
+        owl:NamedIndividual ;
+    rdfs:label "Bols Crème de Cacao Brown"@ru ;
+    liq:abvPct 24.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_lucas_bols ;
+    liq:producedIn liq:Country_niderlandy ;
+    liq:sugarGpl 395.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Тёмный какао. Лёгкая бобовая горчинка есть, но не структурная — bitter=0."@ru .
+
+liq:L29 a liq:Taste_E_C_F,
+        owl:NamedIndividual ;
+    rdfs:label "Amarula"@ru ;
+    liq:abvPct 17.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_amarula___distell ;
+    liq:producedIn liq:Country_uar ;
+    liq:sugarGpl 200.0 ;
+    liq:volumeL 0.75 ;
+    liq:woodContact true ;
+    rdfs:comment "Сливки + плод марулы. База — выдержанный фруктовый дистиллят, поэтому wood_contact=1. Не «неирландский Baileys», а другой L3."@ru .
+
+liq:L30 a liq:Taste_E_E_C,
+        owl:NamedIndividual ;
+    rdfs:label "Warninks Advocaat"@ru ;
+    liq:abvPct 17.2 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_warninks ;
+    liq:producedIn liq:Country_niderlandy ;
+    liq:sugarGpl 260.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Желток + бренди + сахар + ваниль. Без праздничных специй — классический адвокат."@ru .
+
+liq:abvPct a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "крепость"@ru ;
+    liq:featureOf liq:Feature_abv ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range xsd:decimal .
+
+liq:containsLiqueur a owl:ObjectProperty ;
+    rdfs:label "содержит ликёр"@ru ;
+    rdfs:domain liq:Cocktail ;
+    rdfs:range liq:Liqueur .
+
+liq:featureOf a owl:AnnotationProperty ;
+    rdfs:label "соответствует признаку"@ru .
+
+liq:hasSugarClass a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "имеет класс сладости"@ru ;
+    liq:featureOf liq:Feature_sugarClass ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range liq:SugarClass .
+
+liq:isBitter a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "выраженная горечь"@ru ;
+    liq:featureOf liq:Feature_bitter ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range xsd:boolean .
+
+liq:isFeatureOf a owl:ObjectProperty ;
+    rdfs:label "является признаком"@ru ;
+    rdfs:domain liq:Feature .
+
+liq:producedBy a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "выпускает производитель"@ru ;
+    liq:featureOf liq:Feature_producer ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range liq:Producer .
+
+liq:producedIn a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "произведён в стране"@ru ;
+    liq:featureOf liq:Feature_country ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range liq:Country .
+
+liq:sugarGpl a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "содержание сахара"@ru ;
+    liq:featureOf liq:Feature_sugar ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range xsd:decimal .
+
+liq:sweeterThan a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "слаще, чем"@ru .
+
+liq:volumeL a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "объём бутылки"@ru ;
+    liq:featureOf liq:Feature_volume ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range xsd:decimal .
+
+liq:woodContact a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:label "контакт с деревом"@ru ;
+    liq:featureOf liq:Feature_wood ;
+    rdfs:domain liq:Liqueur ;
+    rdfs:range xsd:boolean .
+
+liq:Country_aponia a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Япония"@ru .
+
+liq:Country_avstralia a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Австралия"@ru .
+
+liq:Country_barbados a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Барбадос"@ru .
+
+liq:Country_germania a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Германия"@ru .
+
+liq:Country_irlandia a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Ирландия"@ru .
+
+liq:Country_meksika a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Мексика"@ru .
+
+liq:Country_uar a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "ЮАР"@ru .
+
+liq:Country_velikobritania a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Великобритания"@ru .
+
+liq:Country_venesuela a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Венесуэла"@ru .
+
+liq:Feature_abv a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Крепость"@ru ;
+    liq:isFeatureOf liq:Liqueur ;
+    rdfs:comment "Единица измерения % об."@ru .
+
+liq:Feature_bitter a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Выраженная горечь"@ru ;
+    liq:isFeatureOf liq:Liqueur .
+
+liq:Feature_country a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Страна производства"@ru ;
+    liq:isFeatureOf liq:Liqueur .
+
+liq:Feature_producer a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Производитель"@ru ;
+    liq:isFeatureOf liq:Liqueur .
+
+liq:Feature_sugar a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Содержание сахара"@ru ;
+    liq:isFeatureOf liq:Liqueur ;
+    rdfs:comment "Единица измерения г/л"@ru .
+
+liq:Feature_sugarClass a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Класс сладости"@ru ;
+    liq:isFeatureOf liq:Liqueur .
+
+liq:Feature_volume a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Объём бутылки"@ru ;
+    liq:isFeatureOf liq:Liqueur ;
+    rdfs:comment "Единица измерения л"@ru .
+
+liq:Feature_wood a liq:Feature,
+        owl:NamedIndividual ;
+    rdfs:label "Контакт с деревом"@ru ;
+    liq:isFeatureOf liq:Liqueur .
+
+liq:L01 a liq:Taste_H_S_M,
+        owl:NamedIndividual ;
+    rdfs:label "Bols Crème de Menthe Green"@ru ;
+    liq:abvPct 24.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_lucas_bols ;
+    liq:producedIn liq:Country_niderlandy ;
+    liq:sugarGpl 400.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Эталон однотравной мяты. Сахар crème-уровня (≥250 г/л). Горечь ментола не считается «выраженной горечью» в смысле bitter=1."@ru .
+
+liq:L10 a liq:Taste_F_C_Z,
+        owl:NamedIndividual ;
+    rdfs:label "Grand Marnier Cordon Rouge"@ru ;
+    liq:abvPct 40.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_grand_marnier ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 214.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact true ;
+    rdfs:comment "Цедра + коньяк. Дерево приходит из выдержанной базы, не из настойки апельсина."@ru .
+
+liq:L12 a liq:Taste_F_B_D,
+        owl:NamedIndividual ;
+    rdfs:label "Lejay Crème de Cassis de Dijon"@ru ;
+    liq:abvPct 20.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_lejay_lagoute ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 400.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Эталон кассиса. Crème ⇒ сахар ≥250 г/л, обычно ближе к 400. Танин ягоды есть, структурной горечи нет."@ru .
+
+liq:L20 a liq:Taste_N_K_B,
+        owl:NamedIndividual ;
+    rdfs:label "Disaronno Originale"@ru ;
+    liq:abvPct 28.0 ;
+    liq:hasSugarClass liq:SugarClass_sladkii ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_illva_saronno ;
+    liq:producedIn liq:Country_italia ;
+    liq:sugarGpl 300.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Профиль абрикосовой косточки / марципана. Горькое ядро ≠ bitter=1: это аромат бензальдегида, не генциан."@ru .
+
+liq:L24 a liq:Taste_R_F_D,
+        owl:NamedIndividual ;
+    rdfs:label "Mr Black Cold Brew"@ru ;
+    liq:abvPct 25.0 ;
+    liq:hasSugarClass liq:SugarClass_malosladkii ;
+    liq:isBitter true ;
+    liq:producedBy liq:Producer_mr_black ;
+    liq:producedIn liq:Country_avstralia ;
+    liq:sugarGpl 160.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Cold brew, меньше сахара, чем у Kahlúa. Горечь эспрессо = bitter=1. Ромовой сладости нет."@ru .
+
+liq:L27 a liq:Taste_R_C_W,
+        owl:NamedIndividual ;
+    rdfs:label "Bols Crème de Cacao White"@ru ;
+    liq:abvPct 24.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_lucas_bols ;
+    liq:producedIn liq:Country_niderlandy ;
+    liq:sugarGpl 395.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Белый какао: масло какао + ваниль, без тёмного боба. Тот же сахар, другой L3."@ru .
+
+liq:Producer_amarula___distell a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Amarula / Distell"@ru .
+
+liq:Producer_antica_distilleria_quaglia a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Antica Distilleria Quaglia"@ru .
+
+liq:Producer_averna___campari_group a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Averna / Campari Group"@ru .
+
+liq:Producer_bacardi a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Bacardi"@ru .
+
+liq:Producer_chartreuse_diffusion a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Chartreuse Diffusion"@ru .
+
+liq:Producer_diageo a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Diageo"@ru .
+
+liq:Producer_frangelico___gruppo_campari a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Frangelico / Gruppo Campari"@ru .
+
+liq:Producer_fratelli_branca a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Fratelli Branca"@ru .
+
+liq:Producer_grand_marnier a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Grand Marnier"@ru .
+
+liq:Producer_illva_saronno a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Illva Saronno"@ru .
+
+liq:Producer_lejay_lagoute a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Lejay Lagoute"@ru .
+
+liq:Producer_luxardo a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Luxardo"@ru .
+
+liq:Producer_mast_j_germeister a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Mast-Jägermeister"@ru .
+
+liq:Producer_montenegro a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Montenegro"@ru .
+
+liq:Producer_mr_black a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Mr Black"@ru .
+
+liq:Producer_p_res_chartreux a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Pères Chartreux"@ru .
+
+liq:Producer_ponche_crema___various a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Ponche Crema / various"@ru .
+
+liq:Producer_r_my_cointreau a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Rémy Cointreau"@ru .
+
+liq:Producer_suntory a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Suntory"@ru .
+
+liq:Producer_villa_massa a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Villa Massa"@ru .
+
+liq:Producer_warninks a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Warninks"@ru .
+
+liq:Taste_E_C_F a owl:Class ;
+    rdfs:label "Фруктовые сливки"@ru ;
+    rdfs:subClassOf liq:Taste_E_C .
+
+liq:Taste_E_C_G a owl:Class ;
+    rdfs:label "Зерновые сливки"@ru ;
+    rdfs:subClassOf liq:Taste_E_C .
+
+liq:Taste_E_E_C a owl:Class ;
+    rdfs:label "Классический адвокат"@ru ;
+    rdfs:subClassOf liq:Taste_E_E .
+
+liq:Taste_E_E_S a owl:Class ;
+    rdfs:label "Пряный эггног"@ru ;
+    rdfs:subClassOf liq:Taste_E_E .
+
+liq:Taste_F_B_D a owl:Class ;
+    rdfs:label "Тёмноягодные"@ru ;
+    rdfs:subClassOf liq:Taste_F_B .
+
+liq:Taste_F_B_L a owl:Class ;
+    rdfs:label "Светлоягодные"@ru ;
+    rdfs:subClassOf liq:Taste_F_B .
+
+liq:Taste_F_C_J a owl:Class ;
+    rdfs:label "Соковые"@ru ;
+    rdfs:subClassOf liq:Taste_F_C .
+
+liq:Taste_F_S_A a owl:Class ;
+    rdfs:label "Абрикосовые"@ru ;
+    rdfs:subClassOf liq:Taste_F_S .
+
+liq:Taste_F_S_P a owl:Class ;
+    rdfs:label "Персиковые"@ru ;
+    rdfs:subClassOf liq:Taste_F_S .
+
+liq:Taste_F_T_C a owl:Class ;
+    rdfs:label "Кокосовые"@ru ;
+    rdfs:subClassOf liq:Taste_F_T .
+
+liq:Taste_H_S_M a owl:Class ;
+    rdfs:label "Мятные"@ru ;
+    rdfs:subClassOf liq:Taste_H_S .
+
+liq:Taste_H_S_W a owl:Class ;
+    rdfs:label "Полынные"@ru ;
+    rdfs:subClassOf liq:Taste_H_S .
+
+liq:Taste_N_H_F a owl:Class ;
+    rdfs:label "Фундучные"@ru ;
+    rdfs:subClassOf liq:Taste_N_H .
+
+liq:Taste_N_H_W a owl:Class ;
+    rdfs:label "Грецкоореховые"@ru ;
+    rdfs:subClassOf liq:Taste_N_H .
+
+liq:Taste_N_K_B a owl:Class ;
+    rdfs:label "Горько-марципановые"@ru ;
+    rdfs:subClassOf liq:Taste_N_K .
+
+liq:Taste_N_K_S a owl:Class ;
+    rdfs:label "Сладко-миндальные"@ru ;
+    rdfs:subClassOf liq:Taste_N_K .
+
+liq:Taste_R_C_K a owl:Class ;
+    rdfs:label "Тёмный шоколад"@ru ;
+    rdfs:subClassOf liq:Taste_R_C .
+
+liq:Taste_R_C_W a owl:Class ;
+    rdfs:label "Белый шоколад"@ru ;
+    rdfs:subClassOf liq:Taste_R_C .
+
+liq:Taste_R_F_D a owl:Class ;
+    rdfs:label "Сухие"@ru ;
+    rdfs:subClassOf liq:Taste_R_F .
+
+liq:Taste_R_F_R a owl:Class ;
+    rdfs:label "Ромовые"@ru ;
+    rdfs:subClassOf liq:Taste_R_F .
+
+liq:L08 a liq:Taste_F_C_Z,
+        owl:NamedIndividual ;
+    rdfs:label "Cointreau"@ru ;
+    liq:abvPct 40.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_r_my_cointreau ;
+    liq:producedIn liq:Country_francia ;
+    liq:sugarGpl 200.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Эталон triple sec на смеси сладкой и горькой апельсиновой цедры. Горькая цедра ≠ bitter=1."@ru .
+
+liq:L28 a liq:Taste_E_C_G,
+        owl:NamedIndividual ;
+    rdfs:label "Baileys Original Irish Cream"@ru ;
+    liq:abvPct 17.0 ;
+    liq:hasSugarClass liq:SugarClass_umerennyi ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_diageo ;
+    liq:producedIn liq:Country_irlandia ;
+    liq:sugarGpl 224.0 ;
+    liq:volumeL 1.0 ;
+    liq:woodContact true ;
+    rdfs:comment "Эталон зерновых сливок. Дерево = выдержанный ирландский виски в базе. Бутылка 1,0 л — частый розлив."@ru .
+
+liq:Producer_pernod_ricard a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Pernod Ricard"@ru .
+
+liq:Taste_E a owl:Class ;
+    rdfs:label "Эмульсивные"@ru ;
+    rdfs:subClassOf liq:Liqueur .
+
+liq:Taste_E_C a owl:Class ;
+    rdfs:label "Сливочные"@ru ;
+    rdfs:subClassOf liq:Taste_E .
+
+liq:Taste_E_E a owl:Class ;
+    rdfs:label "Яичные"@ru ;
+    rdfs:subClassOf liq:Taste_E .
+
+liq:Taste_F_B a owl:Class ;
+    rdfs:label "Ягодные"@ru ;
+    rdfs:subClassOf liq:Taste_F .
+
+liq:Taste_F_C a owl:Class ;
+    rdfs:label "Цитрусовые"@ru ;
+    rdfs:subClassOf liq:Taste_F .
+
+liq:Taste_F_S a owl:Class ;
+    rdfs:label "Косточковые"@ru ;
+    rdfs:subClassOf liq:Taste_F .
+
+liq:Taste_F_T a owl:Class ;
+    rdfs:label "Тропические"@ru ;
+    rdfs:subClassOf liq:Taste_F .
+
+liq:Taste_F_T_M a owl:Class ;
+    rdfs:label "Дынно-банановые"@ru ;
+    rdfs:subClassOf liq:Taste_F_T .
+
+liq:Taste_H a owl:Class ;
+    rdfs:label "Травяные"@ru ;
+    rdfs:subClassOf liq:Liqueur .
+
+liq:Taste_H_M a owl:Class ;
+    rdfs:label "Смесь трав"@ru ;
+    rdfs:subClassOf liq:Taste_H .
+
+liq:Taste_H_M_K a owl:Class ;
+    rdfs:label "Кройтер"@ru ;
+    rdfs:subClassOf liq:Taste_H_M .
+
+liq:Taste_H_S a owl:Class ;
+    rdfs:label "Однотравные"@ru ;
+    rdfs:subClassOf liq:Taste_H .
+
+liq:Taste_N a owl:Class ;
+    rdfs:label "Ореховые"@ru ;
+    rdfs:subClassOf liq:Liqueur .
+
+liq:Taste_N_H a owl:Class ;
+    rdfs:label "Скорлупные"@ru ;
+    rdfs:subClassOf liq:Taste_N .
+
+liq:Taste_N_K a owl:Class ;
+    rdfs:label "Ядра косточковых"@ru ;
+    rdfs:subClassOf liq:Taste_N .
+
+liq:Taste_R a owl:Class ;
+    rdfs:label "Обжаренные"@ru ;
+    rdfs:subClassOf liq:Liqueur .
+
+liq:Taste_R_C a owl:Class ;
+    rdfs:label "Какао"@ru ;
+    rdfs:subClassOf liq:Taste_R .
+
+liq:Taste_R_F a owl:Class ;
+    rdfs:label "Кофейные"@ru ;
+    rdfs:subClassOf liq:Taste_R .
+
+liq:Producer_giffard a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Giffard"@ru .
+
+liq:Taste_F_C_Z a owl:Class ;
+    rdfs:label "Цедровые"@ru ;
+    rdfs:subClassOf liq:Taste_F_C .
+
+liq:Taste_H_M_A a owl:Class ;
+    rdfs:label "Амаро"@ru ;
+    rdfs:subClassOf liq:Taste_H_M .
+
+liq:L25 a liq:Taste_R_F_R,
+        owl:NamedIndividual ;
+    rdfs:label "Kahlúa"@ru ;
+    liq:abvPct 16.0 ;
+    liq:hasSugarClass liq:SugarClass_cr_me ;
+    liq:isBitter false ;
+    liq:producedBy liq:Producer_pernod_ricard ;
+    liq:producedIn liq:Country_meksika ;
+    liq:sugarGpl 393.0 ;
+    liq:volumeL 0.7 ;
+    liq:woodContact false ;
+    rdfs:comment "Кофе + ром + высокий сахар. Горечь кофе перекрыта патокой, поэтому bitter=0. Есть версии 20%, берём массовый 16%."@ru .
+
+liq:Producer_lucas_bols a liq:Producer,
+        owl:NamedIndividual ;
+    rdfs:label "Lucas Bols"@ru .
+
+liq:Taste_F a owl:Class ;
+    rdfs:label "Фруктовые"@ru ;
+    rdfs:subClassOf liq:Liqueur .
+
+liq:Country_niderlandy a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Нидерланды"@ru .
+
+liq:SugarClass a owl:Class ;
+    rdfs:label "Класс сладости"@ru ;
+    owl:oneOf ( liq:SugarClass_malosladkii liq:SugarClass_umerennyi liq:SugarClass_sladkii liq:SugarClass_cr_me ) .
+
+liq:SugarClass_malosladkii a liq:SugarClass,
+        owl:NamedIndividual ;
+    rdfs:label "малосладкий"@ru .
+
+liq:Country_francia a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Франция"@ru .
+
+liq:Country_italia a liq:Country,
+        owl:NamedIndividual ;
+    rdfs:label "Италия"@ru .
+
+liq:SugarClass_cr_me a liq:SugarClass,
+        owl:NamedIndividual ;
+    rdfs:label "crème"@ru ;
+    liq:sweeterThan liq:SugarClass_sladkii .
+
+liq:Cocktail a owl:Class ;
+    rdfs:label "Коктейль"@ru ;
+    rdfs:comment "Коктейли из базы ЛР5"@ru .
+
+liq:Feature a owl:Class ;
+    rdfs:label "Признак"@ru ;
+    rdfs:comment "Характеристика, которой описывается ликёр"@ru .
+
+liq:SugarClass_sladkii a liq:SugarClass,
+        owl:NamedIndividual ;
+    rdfs:label "сладкий"@ru ;
+    liq:sweeterThan liq:SugarClass_umerennyi .
+
+liq:SugarClass_umerennyi a liq:SugarClass,
+        owl:NamedIndividual ;
+    rdfs:label "умеренный"@ru ;
+    liq:sweeterThan liq:SugarClass_malosladkii .
+
+liq:Country a owl:Class ;
+    rdfs:label "Страна"@ru .
+
+liq:Liqueur a owl:Class ;
+    rdfs:label "Ликёр"@ru ;
+    rdfs:comment "Корень таксономии вкуса из ЛР1"@ru .
+
+liq:Producer a owl:Class ;
+    rdfs:label "Производитель"@ru .
+

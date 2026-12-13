@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ликёры — диалог</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/chat.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Ликёрная карта</h1>
+    <span class="sub">Спросите о ликёрах и коктейлях своими словами</span>
+  </header>
+
+  <main class="layout">
+    <section class="panel chat">
+      <header><h2>Беседа</h2>
+        <label class="explain-toggle"><input type="checkbox" id="explain"> показывать разбор</label>
+      </header>
+      <div class="body">
+        <div id="log" class="log" aria-live="polite"></div>
+        <div class="examples" id="examples"></div>
+        <form id="ask" class="ask" autocomplete="off">
+          <input class="input" id="text" placeholder="Например, сколько градусов в Егермейстере?" aria-label="Вопрос">
+          <button class="btn primary" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+
+    <aside class="panel sticky">
+      <header><h2>История операций</h2></header>
+      <div class="body">
+        <div class="row">
+          <button class="btn" id="undo" title="Отменить последнее изменение данных">Отменить правку</button>
+          <button class="btn" id="redo" title="Снова применить отменённое">Вернуть</button>
+        </div>
+        <ol class="history" id="history"></ol>
+        <div class="row">
+          <button class="btn" id="clear" title="Очистить историю, данные останутся">Очистить историю</button>
+          <button class="btn ghost" id="reset" title="Начать новую беседу с исходными данными">Новая беседа</button>
+        </div>
+
+        <div class="label">Лайки</div>
+        <div class="profile-row" id="likes"></div>
+        <div class="label">Дизлайки</div>
+        <div class="profile-row" id="dislikes"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* Дополнения к общему style.css (ЛР3) для диалоговой системы. */
+.chat .body { display: grid; gap: 12px; }
+.log { display: grid; gap: 10px; min-height: 380px; max-height: calc(100vh - 290px); overflow: auto; padding: 4px 2px; }
+.msg { max-width: 80%; padding: 9px 13px; border-radius: 14px; white-space: pre-line; }
+.msg.user { justify-self: end; background: var(--accent); color: var(--accent-ink); border-bottom-right-radius: 4px; }
+.msg.bot { justify-self: start; background: #fff; border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+.msg .kind { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); margin-bottom: 3px; }
+.msg .parse { margin-top: 6px; font-size: 12px; color: var(--ink-3); border-top: 1px dashed var(--line); padding-top: 5px; }
+.msg .parse b { color: var(--ink-2); font-weight: 600; }
+.msg .fix { color: var(--amber); }
+.log:not(.explain) .parse { display: none; }
+.ask { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; }
+.explain-toggle { margin-left: auto; font-size: 13px; color: var(--ink-2); display: inline-flex; gap: 6px; align-items: center; }
+
+.history { padding-left: 0; margin: 10px 0; list-style: none; display: grid; gap: 6px; }
+.history li button {
+  width: 100%; text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 10px;
+  padding: 7px 10px; cursor: pointer; font-size: 13px; color: var(--ink-2); display: grid; grid-template-columns: 26px 1fr; gap: 6px;
+}
+.history li button:hover { border-color: #bfae97; }
+.history li.changed button { border-left: 4px solid var(--amber); }
+.history .num { font-family: var(--serif); color: var(--accent); }
+.history .kind { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-3); display: block; }
+.btn:disabled { opacity: .45; cursor: default; }

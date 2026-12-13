@@ -1,0 +1,147 @@
+﻿идентификатор;подпись;вид
+Cocktail;Коктейль;класс
+Country;Страна;класс
+Feature;Признак;класс
+Liqueur;Ликёр;класс
+Producer;Производитель;класс
+SugarClass;Класс сладости;класс
+Taste_E;Эмульсивные;класс
+Taste_E_C;Сливочные;класс
+Taste_E_C_F;Фруктовые сливки;класс
+Taste_E_C_G;Зерновые сливки;класс
+Taste_E_E;Яичные;класс
+Taste_E_E_C;Классический адвокат;класс
+Taste_E_E_S;Пряный эггног;класс
+Taste_F;Фруктовые;класс
+Taste_F_B;Ягодные;класс
+Taste_F_B_D;Тёмноягодные;класс
+Taste_F_B_L;Светлоягодные;класс
+Taste_F_C;Цитрусовые;класс
+Taste_F_C_J;Соковые;класс
+Taste_F_C_Z;Цедровые;класс
+Taste_F_S;Косточковые;класс
+Taste_F_S_A;Абрикосовые;класс
+Taste_F_S_P;Персиковые;класс
+Taste_F_T;Тропические;класс
+Taste_F_T_C;Кокосовые;класс
+Taste_F_T_M;Дынно-банановые;класс
+Taste_H;Травяные;класс
+Taste_H_M;Смесь трав;класс
+Taste_H_M_A;Амаро;класс
+Taste_H_M_K;Кройтер;класс
+Taste_H_S;Однотравные;класс
+Taste_H_S_M;Мятные;класс
+Taste_H_S_W;Полынные;класс
+Taste_N;Ореховые;класс
+Taste_N_H;Скорлупные;класс
+Taste_N_H_F;Фундучные;класс
+Taste_N_H_W;Грецкоореховые;класс
+Taste_N_K;Ядра косточковых;класс
+Taste_N_K_B;Горько-марципановые;класс
+Taste_N_K_S;Сладко-миндальные;класс
+Taste_R;Обжаренные;класс
+Taste_R_C;Какао;класс
+Taste_R_C_K;Тёмный шоколад;класс
+Taste_R_C_W;Белый шоколад;класс
+Taste_R_F;Кофейные;класс
+Taste_R_F_D;Сухие;класс
+Taste_R_F_R;Ромовые;класс
+Cocktail_amaretto_sauer;Амаретто сауэр;экземпляр
+Cocktail_b_52;B-52;экземпляр
+Cocktail_belyi_russkii;Белый русский;экземпляр
+Cocktail_espresso_martini;Эспрессо-мартини;экземпляр
+Cocktail_kir;Кир;экземпляр
+Cocktail_kosmopoliten;Космополитен;экземпляр
+Cocktail_kuznecik__grasshopper;Кузнечик (Grasshopper);экземпляр
+Cocktail_margarita;Маргарита;экземпляр
+Cocktail_mudslide;Mudslide;экземпляр
+Country_aponia;Япония;экземпляр
+Country_avstralia;Австралия;экземпляр
+Country_barbados;Барбадос;экземпляр
+Country_francia;Франция;экземпляр
+Country_germania;Германия;экземпляр
+Country_irlandia;Ирландия;экземпляр
+Country_italia;Италия;экземпляр
+Country_meksika;Мексика;экземпляр
+Country_niderlandy;Нидерланды;экземпляр
+Country_uar;ЮАР;экземпляр
+Country_velikobritania;Великобритания;экземпляр
+Country_venesuela;Венесуэла;экземпляр
+Feature_abv;Крепость;экземпляр
+Feature_bitter;Выраженная горечь;экземпляр
+Feature_country;Страна производства;экземпляр
+Feature_producer;Производитель;экземпляр
+Feature_sugar;Содержание сахара;экземпляр
+Feature_sugarClass;Класс сладости;экземпляр
+Feature_taste;Вкус;экземпляр
+Feature_volume;Объём бутылки;экземпляр
+Feature_wood;Контакт с деревом;экземпляр
+L01;Bols Crème de Menthe Green;экземпляр
+L02;Génépi des Pères Chartreux;экземпляр
+L03;Jägermeister;экземпляр
+L04;Chartreuse Verte;экземпляр
+L05;Amaro Averna;экземпляр
+L06;Fernet-Branca;экземпляр
+L07;Amaro Montenegro;экземпляр
+L08;Cointreau;экземпляр
+L09;Villa Massa Limoncello;экземпляр
+L10;Grand Marnier Cordon Rouge;экземпляр
+L11;Giffard Pamplemousse;экземпляр
+L12;Lejay Crème de Cassis de Dijon;экземпляр
+L13;Ponche Crema;экземпляр
+L14;Giffard Crème de Fraise des Bois;экземпляр
+L15;Giffard Abricot du Roussillon;экземпляр
+L16;Archers Peach Schnapps;экземпляр
+L17;Malibu Original;экземпляр
+L18;Midori;экземпляр
+L19;Bols Crème de Banane;экземпляр
+L20;Disaronno Originale;экземпляр
+L21;Luxardo Amaretto di Saschira;экземпляр
+L22;Frangelico;экземпляр
+L23;Nocino Riserva;экземпляр
+L24;Mr Black Cold Brew;экземпляр
+L25;Kahlúa;экземпляр
+L26;Bols Crème de Cacao Brown;экземпляр
+L27;Bols Crème de Cacao White;экземпляр
+L28;Baileys Original Irish Cream;экземпляр
+L29;Amarula;экземпляр
+L30;Warninks Advocaat;экземпляр
+Producer_amarula___distell;Amarula / Distell;экземпляр
+Producer_antica_distilleria_quaglia;Antica Distilleria Quaglia;экземпляр
+Producer_averna___campari_group;Averna / Campari Group;экземпляр
+Producer_bacardi;Bacardi;экземпляр
+Producer_chartreuse_diffusion;Chartreuse Diffusion;экземпляр
+Producer_diageo;Diageo;экземпляр
+Producer_frangelico___gruppo_campari;Frangelico / Gruppo Campari;экземпляр
+Producer_fratelli_branca;Fratelli Branca;экземпляр
+Producer_giffard;Giffard;экземпляр
+Producer_grand_marnier;Grand Marnier;экземпляр
+Producer_illva_saronno;Illva Saronno;экземпляр
+Producer_lejay_lagoute;Lejay Lagoute;экземпляр
+Producer_lucas_bols;Lucas Bols;экземпляр
+Producer_luxardo;Luxardo;экземпляр
+Producer_mast_j_germeister;Mast-Jägermeister;экземпляр
+Producer_montenegro;Montenegro;экземпляр
+Producer_mr_black;Mr Black;экземпляр
+Producer_p_res_chartreux;Pères Chartreux;экземпляр
+Producer_pernod_ricard;Pernod Ricard;экземпляр
+Producer_ponche_crema___various;Ponche Crema / various;экземпляр
+Producer_r_my_cointreau;Rémy Cointreau;экземпляр
+Producer_suntory;Suntory;экземпляр
+Producer_villa_massa;Villa Massa;экземпляр
+Producer_warninks;Warninks;экземпляр
+SugarClass_cr_me;crème;экземпляр
+SugarClass_malosladkii;малосладкий;экземпляр
+SugarClass_sladkii;сладкий;экземпляр
+SugarClass_umerennyi;умеренный;экземпляр
+abvPct;крепость;свойство
+containsLiqueur;содержит ликёр;свойство
+hasSugarClass;имеет класс сладости;свойство
+isBitter;выраженная горечь;свойство
+isFeatureOf;является признаком;свойство
+producedBy;выпускает производитель;свойство
+producedIn;произведён в стране;свойство
+sugarGpl;содержание сахара;свойство
+sweeterThan;слаще, чем;свойство
+volumeL;объём бутылки;свойство
+woodContact;контакт с деревом;свойство

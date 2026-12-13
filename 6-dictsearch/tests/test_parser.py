@@ -18,6 +18,10 @@ class TermTest(unittest.TestCase):
         self.assertEqual(self.term("что-нибудь приторно сладкое"), "sickly")
         self.assertEqual(self.term("ликёр совсем не сладкий"), "very_not")
 
+    def test_moderate_is_one_term(self) -> None:
+        self.assertEqual(self.term("умеренно сладкие ликёры"), "medium")
+        self.assertEqual(self.term("ликёры средней сладости"), "medium")
+
     def test_conflict_of_two_terms(self) -> None:
         query = qa().parse("сладкий ликёр без сахара")
         self.assertEqual((query.kind, query.reason), ("refuse", "conflict"))

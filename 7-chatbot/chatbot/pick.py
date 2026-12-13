@@ -31,26 +31,22 @@ def numeric(q):
     return limits
 
 
+SWEET = r"слад|сахар|притор|сироп|десерт|послаще"
+
+
 def filters(q, s):
     taste = {d.taste.levels[:i+1] for d in s.drinks.values() for i, v in enumerate(d.taste.levels) if v in q.tastes}
     data = {"countries": list(q.countries), "taste": [list(path) for path in sorted(taste)]}
-    if q.has(r"сладк|высоким содержанием сахара"):
-        data["sugar_classes"] = sugar_classes(q)
     return add_flags(q, data)
 
 
-def sugar_classes(q):
-    if q.has(r"не (очень|слишком) слад"):
-        return ["малосладкий", "умеренный"]
-    return positive_sweetness(q)
+def sweetness_terms(q, s):
+    """ЛР6. Термы сладости из вопроса. Выборка идёт по их диапазонам, полученным по анкете."""
+    return s.sweetness.matches(q.text) if q.has(SWEET) and not LIMIT.search(q.text) else []
 
 
-def positive_sweetness(q):
-    if q.has(r"умеренно слад|средней сладост"):
-        return ["умеренный"]
-    if q.has(r"очень слад|приторн"):
-        return ["crème"]
-    return ["малосладкий", "умеренный"] if q.has(r"не сладк|несладк") else ["сладкий", "crème"]
+def sweet_match(drink, terms):
+    return not terms or any(t.covers(drink.sugar) for t in terms)
 
 
 def add_flags(q, data):
@@ -60,18 +56,37 @@ def add_flags(q, data):
 
 
 def search(q, s):
-    data, bounds = filters(q, s), numeric(q)
-    if not any(data.values()) and not bounds:
+    data, bounds, terms = filters(q, s), numeric(q), sweetness_terms(q, s)
+    data, bounds, terms, note = session_filters(s, data, bounds, terms)
+    if not any(data.values()) and not bounds and not terms:
         raise Clarify("Уточните вкус, страну или числовую границу. Например, «травяные крепче 30 градусов».")
-    return listing(search_results(q, s, data, bounds))
+    return note + term_note(terms) + listing(search_results(q, s, data, (bounds, terms)))
 
 
-def search_results(q, s, data, bounds):
+def session_filters(s, data, bounds, terms):
+    """Фильтры, поставленные командами беседы (ЛР7). Условие из вопроса важнее фильтра."""
+    if not s.filters:
+        return data, bounds, terms, ""
+    f, data = s.filters, {k: data.get(k) or s.filters["data"].get(k) for k in s.filters["data"] | data}
+    bounds, terms = list(f["bounds"]) + bounds, terms or f["terms"]
+    return data, bounds, terms, "С учётом фильтров: " + ", ".join(f.get("desc") or []) + ". "
+
+
+def term_note(terms):
+    ranges = [f"«{t.label}» — от {t.low:g} до {t.high:g} г/л" for t in terms]
+    return ("По анкете сладость " + ", ".join(ranges) + ". ") if ranges else ""
+
+
+def search_results(q, s, data, limits):
     validate_scope(q, s)
+    (bounds, terms), query = limits, QueryParser(s.recsys.catalog).parse(folded(data, limits[0]))
+    return [d for d in s.drinks.values() if query.matches(d) and strict_match(d, bounds) and taste_match(d, q) and sweet_match(d, terms)]
+
+
+def folded(data, bounds):
     for key, side, number, strict in bounds:
         fold_bound(data.setdefault(key, {}), side, number)
-    query = QueryParser(s.recsys.catalog).parse(data)
-    return [d for d in s.drinks.values() if query.matches(d) and strict_match(d, bounds) and taste_match(d, q)]
+    return data
 
 
 def validate_scope(q, s):
@@ -126,7 +141,7 @@ def profile(q, s):
 def candidate_pool(q, s):
     if not (q.tastes or q.countries or LIMIT.search(q.text)):
         return None
-    hits = search_results(q, s, filters(q, s), numeric(q))
+    hits = search_results(q, s, filters(q, s), (numeric(q), sweetness_terms(q, s)))
     return [d.id for d in hits]
 
 

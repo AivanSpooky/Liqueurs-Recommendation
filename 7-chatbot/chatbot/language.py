@@ -1,4 +1,4 @@
-"""Словоформы, коррекция одного искажения и привязка упоминаний к каталогу."""
+"""Словоформы, исправление опечаток (ЛР8) и привязка упоминаний к каталогу."""
 from dataclasses import dataclass
 from functools import lru_cache
 import re
@@ -6,6 +6,8 @@ import unicodedata
 
 from pymorphy3 import MorphAnalyzer
 from dialogue.text import plain
+from typos.corrector import NameCorrector
+from typos.distance import damerau_levenshtein
 
 WORDS = re.compile(r"-?\d+(?:[.,]\d+)?|[^\W_]+(?:-[^\W_]+)*|[%<>≤≥]", re.UNICODE)
 MORPH = MorphAnalyzer()
@@ -33,14 +35,12 @@ def lemma(word):
 
 
 def one_edit(a, b):
-    if len(a) != len(b):
-        short, long = sorted((a, b), key=len)
-        return len(long) == len(short) + 1 and any(long[:i] + long[i+1:] == short for i in range(len(long)))
-    diff = [i for i, (x, y) in enumerate(zip(a, b)) if x != y]
-    return len(diff) == 1 or (len(diff) == 2 and diff[1] == diff[0]+1 and a[diff[0]:diff[1]+1] == b[diff[0]:diff[1]+1][::-1])
+    return abs(len(a) - len(b)) <= 1 and damerau_levenshtein(a, b) == 1
 
 
 class Spelling:
+    """Обычные слова вопросов. Допускается одна правка, если кандидат единственный."""
+
     def __init__(self, phrases):
         self.vocabulary = {token for phrase in phrases for token in words(phrase) if len(token) >= 4}
 
@@ -64,6 +64,7 @@ class Question:
     countries: tuple
     corrections: tuple
     commands: tuple
+    doubts: tuple = ()
 
     def has(self, pattern):
         return any(re.search(pattern, layer) for layer in (self.text, self.lemmas, " ".join(self.commands)))
@@ -88,11 +89,16 @@ def nonoverlap(matches):
     return chosen
 
 
+def name_table(table):
+    names = {key: [" ".join(words(a)) for a in aliases] for key, aliases in table["liqueur"].items()}
+    return names | {f"c:{key}": [" ".join(words(a)) for a in aliases] for key, aliases in table["cocktail"].items()}
+
+
 class Language:
     def __init__(self, table, spelling):
         self.patterns = entries(table)
         self.brands = {a: key for key, aliases in table["liqueur"].items() for a in aliases if a.isalpha()}
-        self.spelling = spelling
+        self.spelling, self.names = spelling, NameCorrector(name_table(table))
 
     def mentions(self, text, kind):
         found = [(m.start(), m.end(), key) for pattern, k, key in self.patterns if k == kind for m in pattern.finditer(text)]
@@ -115,16 +121,33 @@ class Language:
 
     def parse(self, raw):
         original = words(raw)
-        tokens = [t if self.recognized_name(t) else self.spelling.correct(t) for t in original]
+        named, doubts = self.restore_names(original)
+        tokens = [t if self.recognized_name(t) else self.spelling.correct(t) for t in named]
         changes = tuple((a, b) for a, b in zip(original, tokens) if a != b)
-        return self.analyze(raw, tokens, changes)
+        return self.analyze(raw, tokens, changes, doubts)
 
-    def analyze(self, raw, tokens, changes):
+    def restore_names(self, original):
+        """ЛР8. Искажённое название заменяется ближайшим по Дамерау — Левенштейну."""
+        tokens, doubts = list(original), []
+        for match in self.names.scan(tokens, lambda i: self.familiar(tokens[i])):
+            self.apply(match, tokens, doubts)
+        return tokens, tuple(doubts)
+
+    def apply(self, match, tokens, doubts):
+        if match.ambiguous:
+            return doubts.append(tuple(dict.fromkeys(c.key for c in match.candidates)))
+        tokens[match.start:match.end] = match.candidates[0].alias.split()
+
+    @lru_cache(maxsize=4096)
+    def familiar(self, token):
+        return self.recognized_name(token) or token in self.spelling.vocabulary or MORPH.word_is_known(token)
+
+    def analyze(self, raw, tokens, changes, doubts=()):
         text = " ".join(tokens)
         found = [self.mentions(text, kind) for kind in ("liqueur", "cocktail", "taste", "country")]
         tagged = substitute(text, found[0])
         slots = [tuple(dict.fromkeys(key for _, _, key in group)) for group in found]
-        return Question(raw, text, " ".join(map(lemma, tokens)), tagged, *slots, changes, tuple(filter(None, map(command, tokens))))
+        return Question(raw, text, " ".join(map(lemma, tokens)), tagged, *slots, changes, tuple(filter(None, map(command, tokens))), doubts)
 
 
 def substitute(text, mentions):

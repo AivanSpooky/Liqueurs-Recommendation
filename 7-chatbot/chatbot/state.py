@@ -8,6 +8,7 @@ from recsys.service import DEFAULT_DATASET, RecommendationService
 from dialogue.classifier import KeywordClassifier
 from dialogue.corpus import Corpus
 from dialogue.refusal import RefusalTemplates
+from dictqa.terms import LinguisticVariable
 
 from .language import Language, Spelling
 
@@ -22,16 +23,22 @@ def resources(root):
     lex = read(data / "lexicon.json")
     model = KeywordClassifier.load(data / "keywords.json", data / "lexicon.json")
     forms = [s.text for s in Corpus.load(data / "questions.json").samples()]
-    return lex, read(data / "cocktails.json"), model, RefusalTemplates.load(data / "refusals.json"), forms
+    return lex, read(data / "cocktails.json"), model, RefusalTemplates.load(data / "refusals.json"), forms, sweetness(root)
+
+
+def sweetness(root):
+    """ЛР6. Лингвистическая переменная «сладость» с границами термов по анкете."""
+    data = root.parent / "6-dictsearch" / "data"
+    return LinguisticVariable.load(data / "terms.json", data / "lexicon.json")
 
 
 class Session:
     def __init__(self, root):
-        self.lex, recipes, self.model, self.refusals, self.forms = resources(root)
+        self.lex, recipes, self.model, self.refusals, self.forms, self.sweetness = resources(root)
         self.drinks = {d.id: d for d in JsonCatalogLoader(DEFAULT_DATASET).load()}
         self.recipes = {r["key"]: deepcopy(r) for r in recipes["cocktails"]}
-        self.mixers, self.groups, self.ratings = recipes["mixers"], set(), {}
-        self.pending, self.last, self.last_fields, self.next_id = None, (), (), 31
+        self.mixers, self.groups, self.ratings, self.filters = recipes["mixers"], set(), {}, None
+        self.pending, self.last, self.last_fields = None, (), ()
 
     @cached_property
     def recsys(self):

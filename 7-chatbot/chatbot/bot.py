@@ -1,16 +1,16 @@
-"""Диалоговая сессия и маршрутизация. В результате доступны класс и объяснение разбора."""
+"""Диалоговая сессия и маршрутизация. В результате доступны класс, объяснение разбора и история."""
 from dataclasses import dataclass, replace
 import re
 from recsys.recommend.types import ValidationError
 
-from . import answers, edits, pick
+from . import answers, edits, history, pick
 from .intent import SHORT_COMPARE, SHORT_FACT, SHORT_MIX, SHORT_RATING, SHORT_RECIPE, decision
 from .language import Question
 from .state import Session
 
 CLASSES = {"domain": "1 · Предметная область", "abilities": "2 · Возможности и профиль",
            "recommend": "3 · Поиск и рекомендации", "compare": "4 · Сравнение",
-           "modify": "5 · Изменение данных", "refuse": "6 · Нет ответа"}
+           "modify": "5 · Изменение данных", "refuse": "6 · Нет ответа", "history": "История операций"}
 DEFINITION = "Ликёр — подслащённый алкогольный напиток с выраженным вкусом основы или ароматических компонентов."
 HANDLERS = {"fact": answers.fact, "recipe": answers.recipe, "taxonomy": answers.taxonomy,
             "definition": lambda q, s: DEFINITION, "edit": edits.edit, "mark": edits.rate, "pair": answers.compare,
@@ -40,26 +40,59 @@ def slots_text(q):
 
 class Chatbot:
     def __init__(self, root):
-        self.session = Session(root)
+        self.session, self.journal = Session(root), history.Journal()
 
     def answer(self, raw):
+        found = history.command(raw)
+        return self.operate(*found, raw) if found else self.logged(raw)
+
+    def logged(self, raw):
+        before = history.snapshot(self.session)
+        reply = self.turn(raw)
+        self.journal.record(raw, reply, before, history.snapshot(self.session))
+        return reply
+
+    def operate(self, name, number, raw):
+        reply = getattr(self, "history_" + name)(number)
+        if name in ("undo", "redo") and reply.action == name:
+            self.journal.note(raw, reply, changed=True)
+        return reply
+
+    def history_show(self, number):
+        return Reply("history", "show", self.journal.listing())
+
+    def history_clear(self, number):
+        self.journal.clear()
+        return Reply("history", "clear", "История беседы очищена. Данные и отметки остались как есть, но отменить прошлые правки уже нельзя.")
+
+    def history_undo(self, number):
+        if not self.journal.undo:
+            return Reply("history", "nothing", "Отменять нечего. Изменений данных нет или они уже отменены.")
+        turn = self.journal.back(self.session)
+        return Reply("history", "undo", f"Отменён шаг {turn.number} «{turn.question}». Данные вернулись к состоянию до него.")
+
+    def history_redo(self, number):
+        if not self.journal.redo:
+            return Reply("history", "nothing", "Возвращать нечего. Отменённых изменений нет.")
+        turn = self.journal.forward(self.session)
+        return Reply("history", "redo", f"Снова применён шаг {turn.number} «{turn.question}».")
+
+    def history_repeat(self, number):
+        turn = self.journal.find(number)
+        if turn is None:
+            return Reply("history", "nothing", "Такого шага в истории нет. Список шагов покажет команда «история».")
+        reply = self.logged(turn.question)
+        return replace(reply, text=f"Повтор шага {turn.number} «{turn.question}». " + reply.text)
+
+    def turn(self, raw):
         if raw.strip().casefold() == "/отмена":
             self.session.pending = None
             return Reply("abilities", "cancel", "Уточнение отменено.")
         return self.continue_turn(raw) if raw.strip() else Reply("refuse", "empty", "Введите вопрос о ликёрах или коктейлях.")
 
     def continue_turn(self, raw):
-        s = self.session
-        if s.pending and s.pending[0] == "card":
-            return self.card(raw, s.pending[1])
-        q = s.language.parse(raw)
+        q = self.session.language.parse(raw)
         return self.respond(self.context(q))
-
-    def card(self, raw, name):
-        try:
-            return Reply("modify", "card", edits.fill_card(self.session, name, raw))
-        except (answers.Clarify, answers.Unavailable) as exc:
-            return Reply("modify", "card", str(exc) + " Можно повторить ввод или ввести /отмена.")
 
     def context(self, q):
         pending, self.session.pending = self.session.pending, None
@@ -86,11 +119,10 @@ class Chatbot:
         return (q.ids and not rest.strip()) or re.fullmatch(r"-?\d+(?:[.,]\d+)?(?: %)?", q.text)
 
     def respond(self, q):
-        s = self.session
-        key, action = decision(q, s)
-        if q.has(r"^(?:что (?:еще )?(?:посоветуешь|попробовать)|дай рекомендации)$"):
-            key, action = "recommend", "profile"
-        return self.execute(key, action, q)
+        if q.doubts and not q.ids:
+            return self.issue("domain", "doubt", q, answers.Clarify(doubt(q.doubts[0], self.session)))
+        follow_up = q.has(r"^(?:что (?:еще )?(?:посоветуешь|попробовать)|дай рекомендации)$")
+        return self.execute(*(("recommend", "profile") if follow_up else decision(q, self.session)), q)
 
     def execute(self, key, action, q):
         try:
@@ -109,6 +141,11 @@ class Chatbot:
             return Reply("refuse", action, str(exc), q)
         self.session.pending = ("clarify", q.raw)
         return Reply(key, action, str(exc), q)
+
+
+def doubt(keys, s):
+    names = [s.recipes[k[2:]]["name"] if k.startswith("c:") else s.drinks[k].name for k in keys]
+    return "Не уверен в названии. Вы имели в виду " + " или ".join(names) + "?"
 
 
 def resolve_reference(q, ids):
